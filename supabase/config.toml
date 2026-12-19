@@ -1,0 +1,12 @@
+project_id = "supplyline"
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+[auth]
+enable_signup = false
+site_url = "http://localhost:3000"
+[auth.email]
+enable_signup = false
+[auth.sms]
+enable_signup = false
+
